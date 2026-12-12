@@ -1,0 +1,148 @@
+const products = [
+  {
+    id: 1,
+    name: " Wireless Headphones",
+    category: "Electronics",
+    price: 2499,
+    oldPrice: 3499,
+    rating: 4.8,
+    reviews: 124,
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900",
+    description:
+      "Experience premium sound quality with these wireless headphones. Designed for comfort, clear audio, and an immersive listening experience.",
+    features: [
+      "Premium sound quality",
+      "Wireless Bluetooth connectivity",
+      "Comfortable over-ear design",
+      "Long-lasting battery",
+    ],
+  },
+  {
+    id: 2,
+    name: "Classic Casual Sneakers",
+    category: "Shoes",
+    price: 1999,
+    oldPrice: 2799,
+    rating: 4.6,
+    reviews: 98,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900",
+    description:
+      "Step into comfort and style with these classic casual sneakers. Perfect for everyday wear and casual outings.",
+    features: [
+      "Comfortable cushioning",
+      "Stylish modern design",
+      "Durable sole",
+      "Suitable for everyday use",
+    ],
+  },
+  {
+    id: 3,
+    name: "Modern Analog Wrist Watch",
+    category: "Accessories",
+    price: 2999,
+    oldPrice: 3999,
+    rating: 4.7,
+    reviews: 156,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900",
+    description:
+      "A modern wrist watch that combines elegant design with everyday functionality.",
+    features: [
+      "Elegant modern design",
+      "Comfortable strap",
+      "Durable construction",
+      "Perfect for daily wear",
+    ],
+  },
+  {
+    id: 4,
+    name: "Premium Cotton T-Shirt",
+    category: "Fashion",
+    price: 899,
+    oldPrice: 1299,
+    rating: 4.5,
+    reviews: 87,
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900",
+    description:
+      "Upgrade your everyday wardrobe with this comfortable and stylish cotton T-shirt.",
+    features: [
+      "Soft cotton fabric",
+      "Modern casual fit",
+      "Easy to maintain",
+      "Comfortable everyday wear",
+    ],
+  },
+  {
+    id: 5,
+    name: "Professional DSLR Camera",
+    category: "Electronics",
+    price: 42999,
+    oldPrice: 49999,
+    rating: 4.9,
+    reviews: 76,
+    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=900",
+    description:
+      "Capture beautiful moments with this professional DSLR camera, designed for detailed photography.",
+    features: [
+      "High-resolution photography",
+      "Professional image quality",
+      "Advanced camera controls",
+      "Ergonomic design",
+    ],
+  },
+  {
+    id: 6,
+    name: "Urban Travel Backpack",
+    category: "Accessories",
+    price: 1599,
+    oldPrice: 2199,
+    rating: 4.6,
+    reviews: 112,
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900",
+    description:
+      "A spacious and stylish backpack designed for everyday travel, college, and work.",
+    features: [
+      "Spacious storage compartments",
+      "Comfortable shoulder straps",
+      "Durable material",
+      "Modern everyday design",
+    ],
+  },
+  {
+    id: 7,
+    name: "Classic Designer Sunglasses",
+    category: "Accessories",
+    price: 1299,
+    oldPrice: 1799,
+    rating: 4.5,
+    reviews: 64,
+    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=900",
+    description:
+      "Complete your look with these stylish sunglasses featuring a timeless design.",
+    features: [
+      "Classic frame design",
+      "Lightweight construction",
+      "Comfortable fit",
+      "Suitable for everyday styling",
+    ],
+  },
+  {
+    id: 8,
+    name: "Portable Bluetooth Speaker",
+    category: "Electronics",
+    price: 1899,
+    oldPrice: 2499,
+    rating: 4.7,
+    reviews: 143,
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=900",
+    description:
+      "Enjoy your favourite music anywhere with this compact and portable Bluetooth speaker.",
+    features: [
+      "Clear and powerful audio",
+      "Wireless Bluetooth connectivity",
+      "Portable design",
+      "Rechargeable battery",
+    ],
+  },
+];
+
+export default products;

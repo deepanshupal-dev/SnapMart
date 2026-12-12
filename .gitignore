@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+node_modules/
+dist/
+
+*.log
+.DS_Store
+Thumbs.db
