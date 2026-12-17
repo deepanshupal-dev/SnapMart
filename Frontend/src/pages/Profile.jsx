@@ -300,11 +300,23 @@ const Profile = () => {
     });
   };
 
-  const profileImageSrc = imagePreview
-    ? imagePreview
-    : user.profileImage
-      ? `http://127.0.0.1:8000${user.profileImage}`
-      : null;
+  const API_ORIGIN = import.meta.env.PROD
+    ? "https://snapmart-api-idsa.onrender.com"
+    : "http://127.0.0.1:8000";
+
+  const profileImageSrc = (() => {
+    if (imagePreview) return imagePreview;
+    if (!user.profileImage) return null;
+
+    const imagePath = user.profileImage.replace(
+      /^http:\/\/127\.0\.0\.1:8000/,
+      "",
+    );
+
+    if (imagePath.startsWith("http")) return imagePath;
+
+    return `${API_ORIGIN}${imagePath}`;
+  })();
 
   if (isLoading) {
     return (
